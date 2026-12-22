@@ -1,0 +1,101 @@
+/* BotArena — plain CSS, no external fonts, no network. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #101623;
+  color: #e8ecf4;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+}
+header.top {
+  background: #0b0f1a;
+  border-bottom: 2px solid #2a3550;
+  padding: 10px 20px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+header.top h1 { margin: 0; font-size: 26px; letter-spacing: 1px; color: #ffd166; }
+header.top .sub { color: #9aa8c2; font-size: 14px; }
+nav.tabs { display: flex; gap: 6px; padding: 10px 20px 0; flex-wrap: wrap; }
+nav.tabs button {
+  background: #1a2236; color: #cfd8ea; border: 1px solid #2a3550;
+  border-bottom: none; border-radius: 8px 8px 0 0;
+  padding: 10px 18px; font-size: 15px; cursor: pointer;
+}
+nav.tabs button.active { background: #24304d; color: #ffd166; font-weight: 700; }
+main { padding: 16px 20px 28px; max-width: 1240px; }
+section.screen { display: none; }
+section.screen.active { display: block; }
+h2 { margin: 4px 0 10px; font-size: 21px; color: #ffd166; }
+h3 { margin: 18px 0 8px; font-size: 16px; color: #9fc3ff; }
+p { margin: 6px 0; }
+.muted { color: #9aa8c2; }
+code, pre {
+  font-family: Consolas, "Courier New", monospace;
+  background: #0b0f1a; border: 1px solid #2a3550; border-radius: 6px;
+}
+code { padding: 1px 5px; }
+pre { padding: 12px; overflow-x: auto; font-size: 13px; white-space: pre-wrap; }
+.panel {
+  background: #182134; border: 1px solid #2a3550; border-radius: 10px;
+  padding: 14px 16px; margin: 12px 0;
+}
+.controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.controls label { font-weight: 600; color: #cfd8ea; }
+select, input[type="text"], input[type="number"], textarea {
+  background: #0b0f1a; color: #e8ecf4; border: 1px solid #3a4a6b;
+  border-radius: 6px; padding: 8px 10px; font-size: 15px;
+}
+button {
+  background: #2b6cb0; color: #fff; border: none; border-radius: 6px;
+  padding: 9px 16px; font-size: 15px; cursor: pointer;
+}
+button:hover { background: #3182ce; }
+button:disabled { background: #3a4a6b; cursor: default; }
+button.secondary { background: #3a4a6b; }
+button.secondary:hover { background: #4a5c84; }
+button.warn { background: #8a5a00; }
+
+/* Seed + log hash: set large so they stay readable in a 1280px screenshot. */
+.duel-id {
+  background: #0b0f1a; border: 2px solid #ffd166; border-radius: 10px;
+  padding: 10px 16px; margin: 12px 0;
+  font-size: 48px; line-height: 1.25; font-weight: 700; color: #ffd166;
+  word-break: break-all;
+}
+.duel-id .hash { color: #9fc3ff; }
+.duel-id .small { font-size: 24px; color: #e8ecf4; font-weight: 400; }
+
+.scoreboard { display: flex; gap: 14px; flex-wrap: wrap; margin: 12px 0; }
+.scorecard {
+  flex: 1 1 220px; background: #182134; border: 1px solid #2a3550;
+  border-radius: 10px; padding: 12px 16px;
+}
+.scorecard .name { font-size: 19px; font-weight: 700; }
+.scorecard .big { font-size: 40px; font-weight: 800; line-height: 1.1; }
+.scorecard .cap { color: #9aa8c2; }
+.order-now {
+  background: #182134; border: 1px solid #2a3550; border-radius: 10px;
+  padding: 14px 16px; margin: 12px 0;
+}
+.order-now .order-line { font-size: 22px; font-weight: 700; }
+.order-now .bids { font-size: 18px; margin: 8px 0; }
+.order-now .why { font-size: 16px; color: #c8f7c5; }
+.order-now .why.lost { color: #ffb4b4; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 14px; }
+th, td { border: 1px solid #2a3550; padding: 6px 9px; text-align: left; }
+th { background: #24304d; color: #ffd166; }
+tr.current td { background: #3a2f10; font-weight: 700; }
+tr.won-a td:first-child { border-left: 4px solid #48bb78; }
+td.num, th.num { text-align: right; }
+.winner { color: #48bb78; font-weight: 700; }
+.loser { color: #9aa8c2; }
+.bar { height: 12px; background: #0b0f1a; border-radius: 6px; overflow: hidden; }
+.bar > div { height: 100%; background: #48bb78; }
+textarea { width: 100%; min-height: 120px; }
+.dev-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .dev-grid { grid-template-columns: 1fr; } }
+footer { padding: 12px 20px; color: #9aa8c2; font-size: 13px; border-top: 1px solid #2a3550; }
