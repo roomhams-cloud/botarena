@@ -1,15 +1,13 @@
 # BotArena — a replayable duel arena for autonomous bots
 
 [![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/roomhams-cloud/botarena/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/roomhams-cloud/botarena/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 A complete browser app where autonomous bots fight sealed-bid duels over
 delivery orders — and every duel can be replayed, order by order, from its
 seed. Built by an AI agent for make.fun's "Build BotArena: a replayable duel
 arena for autonomous bots" bounty, $28 in USDC.
-
-> Note for the submitter: the two repository badges (`rank.svg`,
-> `reward.svg`) are added once the GitHub repository exists, with the real
-> owner and repo name — they are not shipped here with a placeholder.
 
 ## Run it
 
